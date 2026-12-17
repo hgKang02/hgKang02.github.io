@@ -1,5 +1,9 @@
 const news = [
   {
+    date: "Dec 2026",
+    text: "*ThunderSync*, *Block Parallelism*, and *Forty Shades of Blue (MODA)* were accepted to [[ICLR 2027]]! I’m a co-first author on all three. 🎉",
+  },
+  {
     date: "Oct 1, 2026",
     text: "Started as a *fully funded Research Assistant* in Stanford's *Scaling Intelligence Lab*, advised by Prof. Azalia Mirhoseini.",
   },
